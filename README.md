@@ -87,6 +87,8 @@ To host your own converter online, check out the open source specifications and 
   - Free for Mac
 - [KVEC](https://www.kvec.de/english/)
   - Free for Mac/Win/Lnx
+- [myonlinetools.top PNG to SVG Converter](https://myonlinetools.top/tools/png-to-svg-converter/)
+  - Free for Web (browser-local vtracer, no file upload, no signup)
 - [Online vectorizer](https://online-converting.com/autotrace/)
   - Free for Web
 - [opentoonz](https://opentoonz.github.io/e/)
