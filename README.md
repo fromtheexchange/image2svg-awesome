@@ -93,6 +93,8 @@ To host your own converter online, check out the open source specifications and 
   - Free for Win
 - [Photopea](https://www.photopea.com/tuts/vectorize-raster-images/)
   - Free for Web
+- [Play Color by Number](https://playcolorbynumber.com/photo-to-color-by-number)
+  - Free for Web (client-side OKLab shared-arc vectorization)
 - [Pixels to SVG](https://codepen.io/shshaw/pen/XbxvNj)
   - Free for Web
 - [primitive.lol](https://primitive.lol/)
