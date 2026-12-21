@@ -89,6 +89,8 @@ To host your own converter online, check out the open source specifications and 
   - Free for Mac/Win/Lnx
 - [Online vectorizer](https://online-converting.com/autotrace/)
   - Free for Web
+- [SVG Ease](https://svgease.com/)
+  - Free for Web; runs fully in the browser without uploads or signup.
 - [opentoonz](https://opentoonz.github.io/e/)
   - Free for Win
 - [Photopea](https://www.photopea.com/tuts/vectorize-raster-images/)
